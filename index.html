@@ -80,9 +80,14 @@
         <a href="#audit" class="hover:text-tordz-cyan transition">Auditability</a>
         <a href="#board" class="hover:text-tordz-cyan transition">Governance</a>
       </nav>
-      <a href="#stack" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-white tordz-grad shadow-sm hover:opacity-95 transition whitespace-nowrap">
-        Preview GivingStack
-      </a>
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="https://app.tordz.org" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold text-white border border-white/20 bg-white/5 hover:bg-white/15 transition whitespace-nowrap">
+          Sign In
+        </a>
+        <a href="#stack" class="hidden sm:inline-flex px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-white tordz-grad shadow-sm hover:opacity-95 transition whitespace-nowrap">
+          Preview GivingStack
+        </a>
+      </div>
     </div>
   </header>
 
@@ -163,7 +168,7 @@
         </div>
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-tordz-card border border-white/10 text-xs font-semibold text-white shadow-sm self-start sm:self-auto shrink-0">
           <span class="w-2 h-2 rounded-full bg-[#8AD15F]"></span>
-          <span id="activeCountBadge">6 of 6 active</span>
+          <span id="activeCountBadge">4 of 4 active</span>
         </div>
       </div>
 
@@ -239,8 +244,8 @@
 
       <!-- Compact Compliance & Roadmap Note -->
       <div class="mt-5 rounded-xl bg-tordz-card/80 border border-white/10 px-4 py-3 text-xs text-tordz-muted flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-        <span><strong class="text-white"><span id="activeCountFooter">6</span> active verified EINs</strong> &middot; Splits sum to <strong class="text-[#93D16A]">100%</strong> (<span id="totalAmtFooter" class="font-bold text-white">$1,000.00</span>).</span>
-        <span>Reset Default restores the 6 founding TordZ organizations. Live rails launch post-501(c)(3) determination.</span>
+        <span><strong class="text-white"><span id="activeCountFooter">4</span> active verified EINs</strong> &middot; Splits sum to <strong class="text-[#93D16A]">100%</strong> (<span id="totalAmtFooter" class="font-bold text-white">$1,000.00</span>).</span>
+        <span>Reset Default restores the 4 founding TordZ organizations. Live rails launch post-501(c)(3) determination.</span>
       </div>
     </div>
   </section>
@@ -318,20 +323,20 @@
 
   <script>
     const FOUNDING_STACK = [
-      { id: 'msf', name: 'Doctors Without Borders (MSF USA)', ein: '13-3433452', pillar: 'Survive', pct: 30, prevPct: 30, dollars: 300, enabled: true, color: '#0E8FA3', role: 'Frontline emergency care & neutrality (~85% program spend).' },
-      { id: 'waterorg', name: 'Water.org', ein: '58-2060131', pillar: 'Survive', pct: 20, prevPct: 20, dollars: 200, enabled: true, color: '#1CA7EC', role: 'Microfinance-driven clean water infrastructure (~81% program spend).' },
-      { id: 'cw', name: 'charity: water', ein: '22-3936753', pillar: 'Survive', pct: 10, prevPct: 10, dollars: 100, enabled: true, color: '#3FA89A', role: 'Direct rural wells & transparent reporting (~75% program spend).' },
-      { id: 'smile', name: 'Smile Train', ein: '13-3661416', pillar: 'Restore', pct: 15, prevPct: 15, dollars: 150, enabled: true, color: '#53A673', role: 'Year-round local surgical training & lowest cost per surgery.' },
-      { id: 'ops', name: 'Operation Smile', ein: '54-1460147', pillar: 'Restore', pct: 10, prevPct: 10, dollars: 100, enabled: true, color: '#6FA04E', role: 'Immediate volunteer mission deployment where capacity is thin.' },
-      { id: 'pilot', name: 'Pilot Dogs (Columbus, OH)', ein: '31-4379596', pillar: 'Comfort', pct: 15, prevPct: 15, dollars: 150, enabled: true, color: '#6B93B3', role: 'Local independence, companionship, and ending isolation.' }
+      { id: 'msf', name: 'Doctors Without Borders (MSF USA)', ein: '13-3433452', pillar: 'Survive', pct: 35, prevPct: 35, dollars: 350, enabled: true, color: '#0E8FA3', role: 'Frontline emergency care & neutrality (~85% program spend).' },
+      { id: 'waterorg', name: 'Water.org', ein: '58-2060131', pillar: 'Survive', pct: 25, prevPct: 25, dollars: 250, enabled: true, color: '#1CA7EC', role: 'Microfinance-driven clean water access (~81% program spend).' },
+      { id: 'smile', name: 'Smile Train', ein: '13-3661416', pillar: 'Restore', pct: 20, prevPct: 20, dollars: 200, enabled: true, color: '#53A673', role: 'Year-round local surgical training & lowest cost per surgery.' },
+      { id: 'pilot', name: 'Pilot Dogs (Columbus, OH)', ein: '31-4379596', pillar: 'Comfort', pct: 20, prevPct: 20, dollars: 200, enabled: true, color: '#6B93B3', role: 'Local independence, companionship, and ending isolation.' }
     ];
 
     const EXTRA_CATALOG = [
-      { id: 'wck', name: 'World Central Kitchen', ein: '27-3521132', pillar: 'Restore', color: '#29B6F6', role: 'Rapid hot meals for communities hit by disasters and crisis.' },
-      { id: 'feeding', name: 'Feeding America', ein: '36-3673599', pillar: 'Restore', color: '#26A69A', role: 'Nationwide food bank network fighting hunger across the U.S.' },
-      { id: 'stjude', name: "St. Jude Children's Research Hospital", ein: '62-0646012', pillar: 'Restore', color: '#66BB6A', role: 'Pediatric cancer research and care; families never receive a bill.' },
+      { id: 'cw', name: 'charity: water', ein: '22-3936753', pillar: 'Survive', color: '#3FA89A', role: 'Direct rural wells & transparent reporting (~75% program spend).' },
+      { id: 'ops', name: 'Operation Smile', ein: '54-1460147', pillar: 'Restore', color: '#6FA04E', role: 'Immediate volunteer mission deployment where capacity is thin.' },
+      { id: 'wck', name: 'World Central Kitchen', ein: '27-3521132', pillar: 'Restore', color: '#29B6F6', role: 'Rapid hot meals for communities recovering from crisis.' },
+      { id: 'feeding', name: 'Feeding America', ein: '36-3673599', pillar: 'Restore', color: '#26A69A', role: 'Nationwide food bank network restoring food stability.' },
+      { id: 'stjude', name: "St. Jude Children's Research Hospital", ein: '62-0646012', pillar: 'Restore', color: '#66BB6A', role: 'Pediatric cancer research and care; families never pay.' },
       { id: 'habitat', name: 'Habitat for Humanity International', ein: '91-1914868', pillar: 'Restore', color: '#8BC34A', role: 'Safe, affordable homes built alongside partner families.' },
-      { id: 'mofc', name: 'Mid-Ohio Food Collective (Columbus, OH)', ein: '31-0865343', pillar: 'Restore', color: '#82A9C9', role: 'Local Central Ohio food access and community stability.' }
+      { id: 'mofc', name: 'Mid-Ohio Food Collective (Columbus, OH)', ein: '31-0865343', pillar: 'Restore', color: '#82A9C9', role: 'Local Central Ohio food access and family stability.' }
     ];
 
     const FULL_CATALOG = [...FOUNDING_STACK, ...EXTRA_CATALOG];
